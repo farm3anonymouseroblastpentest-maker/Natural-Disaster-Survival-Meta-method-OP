@@ -42,4 +42,3 @@ local Window = Rayfield:CreateWindow({
 
 local Tab = Window:CreateTab("Defense", 4483362458) -- Title, Image
 local Section = Tab:CreateSection("What")
-Section:Set("Wait")
